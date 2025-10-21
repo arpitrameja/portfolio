@@ -1,0 +1,11 @@
+{
+  "name": "modern-portfolio",
+  "version": "1.0.0",
+  "description": "A modern portfolio site",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "" 
+  },
+  "author": "",
+  "license": "MIT"
+}
